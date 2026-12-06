@@ -1,0 +1,9 @@
+Quick Guide check 2026-12-05 23:29:17 host mango
+1 PASS  the ESP32 is connected                   /dev/ttyUSB0
+2 PASS  colorstation.py is running               "Color Station"  status online
+3 PASS  values arrive, again and again           sensor, led
+4 PASS  the hardware is real                     ESP32 + TCS34725 on /dev/ttyUSB0
+5 PASS  the dashboard answers                    localhost 200, 192.168.137.163 200
+6 PASS  the dashboard has the values             sensor=#538032, led=#5FFF00
+7 PASS  control 'color' reaches the LED          set #FF8800, LED followed in 0.2 s
+RESULT 7/7  project "Color Station"  board: ESP32 on /dev/ttyUSB0  host mango  2026-12-05 23:29
