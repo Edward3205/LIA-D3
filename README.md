@@ -20,7 +20,9 @@ Then open http://THE-PI-ADDRESS:5001/
 
 ## What we changed
 1. FIRST CHANGE: WHAT IT DOES, AND WHICH LINES OF main.py
+	It is a new code and what it does is controls the color sensor and RGB LED.
 2. SECOND CHANGE: WHAT IT DOES, AND WHICH LINES OF colorstation.py
+	It displays it in the browser using the website link.
 
 ## Acceptance table
 | ID | Test | Expected | Observed | OK |
